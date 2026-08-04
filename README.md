@@ -4,8 +4,6 @@ I create tools for vocab data mapping.
 ## Features
 * Mapping from multiple file.
 
----
-
 ## Example
 ### How to use
 ```bash

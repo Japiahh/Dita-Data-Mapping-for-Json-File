@@ -1,8 +1,6 @@
 # Dita-Vocab-Data-Mapper
 I create tools for vocab data mapping.
 
----
-
 ## Features
 * Mapping from multiple file.
 
